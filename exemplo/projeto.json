@@ -1,0 +1,18 @@
+{
+  "tracks": [
+    {
+      "title": "Neon Requiem",
+      "aiShare": 55,
+      "humanEdits": 18,
+      "samplesCleared": true,
+      "liveMinutes": 42
+    },
+    {
+      "title": "Glass Choir",
+      "aiShare": 80,
+      "humanEdits": 6,
+      "samplesCleared": false,
+      "liveMinutes": 20
+    }
+  ]
+}
